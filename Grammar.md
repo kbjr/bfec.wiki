@@ -525,6 +525,8 @@ struct Section {
 
 > _TODO: Imports section_
 
+> _Note: The bfec schema language grammar does not define how resolution of imported sub-modules occurs, or what is or is not a validly formatted location to resolve; Resolution semantics are defined by the compiler itself._
+
 ```bfec
 from '~/other-file.bfec' { Foo, Bar };
 from 'https://example.com/baz.bfec' { baz };
