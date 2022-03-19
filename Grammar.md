@@ -347,6 +347,8 @@ The bfec language supports only line comments, beginning with a `#` character
 
 > _TODO: Fixed Integer Types section_
 
+> _Note: Any time the endianness of a type is excluded, it is assumed be little-endian_
+
 #### Unsigned
 
 ```bfec
