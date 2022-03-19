@@ -525,4 +525,9 @@ struct Section {
 
 > _TODO: Imports section_
 
+```bfec
+from '~/other-file.bfec' { Foo, Bar };
+from 'https://example.com/baz.bfec' { baz };
+```
+
 
