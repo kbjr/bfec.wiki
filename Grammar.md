@@ -480,6 +480,11 @@ switch SectionData(SectionType) {
   case content: Content;
   default: invalid;
 }
+
+struct Section {
+  type: SectionType;
+  data: SectionData(@.type);
+}
 ```
 
 ### Invalid and Void Branches
