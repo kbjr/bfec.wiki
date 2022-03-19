@@ -323,6 +323,12 @@ The bfec language supports only line comments, beginning with a `#` character
 
 > _TODO: Unicode String Literals section_
 
+
+
+## Built-in Types
+
+> _TODO: Built-in types section_
+
 ### Fixed Integer Types
 
 > _TODO: Fixed Integer Types section_
@@ -357,11 +363,9 @@ The bfec language supports only line comments, beginning with a `#` character
 
 > _TODO: Arrays section_
 
+### "Take Rest" Expansions
 
-
-## Built-in Types
-
-> _TODO: Built-in types section_
+> _TODO: Take rest expansions section_
 
 
 
@@ -451,19 +455,36 @@ would be laid out in encoded form like this:
 
 
 
+## Enums
+
+> _TODO: Enums section_
+
+```bfec
+enum SectionType: u8 {
+  header = 1;
+  metadata = 2;
+  content = 3;
+}
+```
+
+
+
 ## Switches
 
 > _TODO: Switches section_
 
+```bfec
+switch SectionData(SectionType) {
+  case header: Header;
+  case metadata: Metadata;
+  case content: Content;
+  default: invalid;
+}
+```
+
 ### Invalid and Void Branches
 
 > _TODO: Invalid and void branches section_
-
-
-
-## Enums
-
-> _TODO: Enums section_
 
 
 
