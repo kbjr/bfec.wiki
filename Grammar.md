@@ -309,65 +309,65 @@ The bfec language supports only line comments, beginning with a `#` character
 
 ## Literals / Constants
 
-_TODO: Literals / constants types section_
+> _TODO: Literals / constants types section_
 
 ### Integer Literals
 
-_TODO: Integer Literals section_
+> _TODO: Integer Literals section_
 
 ### Byte String Literals
 
-_TODO: Byte String Literals section_
+> _TODO: Byte String Literals section_
 
 ### Unicode String Literals
 
-_TODO: Unicode String Literals section_
+> _TODO: Unicode String Literals section_
 
 ### Fixed Integer Types
 
-_TODO: Fixed Integer Types section_
+> _TODO: Fixed Integer Types section_
 
 ### Variable-Width Integers
 
-_TODO: Variable-Width Integers section_
+> _TODO: Variable-Width Integers section_
 
 ### Length Fields
 
-_TODO: Length Fields section_
+> _TODO: Length Fields section_
 
 ### Float and Decimal Types
 
-_TODO: Float and Decimal Types section_
+> _TODO: Float and Decimal Types section_
 
 ### Bit Field Types
 
-_TODO: Bit Field Types section_
+> _TODO: Bit Field Types section_
 
 ### Text Types
 
-_TODO: Text Types section_
+> _TODO: Text Types section_
 
 ### Checksum Fields
 
-_TODO: Checksum Fields section_
+> _TODO: Checksum Fields section_
 
 
 
 ## Arrays
 
-_TODO: Arrays section_
+> _TODO: Arrays section_
 
 
 
 ## Built-in Types
 
-_TODO: Built-in types section_
+> _TODO: Built-in types section_
 
 
 
 ## Identifiers
 
-_TODO: Identifiers section_
+> _TODO: Identifiers section_
 
 
 
@@ -435,40 +435,40 @@ would be laid out in encoded form like this:
 
 ### Inline Refinements
 
-_TODO: Inline refinements section_
+> _TODO: Inline refinements section_
 
 ### Conditional Fields
 
-_TODO: Conditional fields section_
+> _TODO: Conditional fields section_
 
 ### Parameters
 
-_TODO: Parameters section_
+> _TODO: Parameters section_
 
 ### Expansions
 
-_TODO: Expansions section_
+> _TODO: Expansions section_
 
 
 
 ## Switches
 
-_TODO: Switches section_
+> _TODO: Switches section_
 
 ### Invalid and Void Branches
 
-_TODO: Invalid and void branches section_
+> _TODO: Invalid and void branches section_
 
 
 
 ## Enums
 
-_TODO: Enums section_
+> _TODO: Enums section_
 
 
 
 ## Imports
 
-_TODO: Imports section_
+> _TODO: Imports section_
 
 
