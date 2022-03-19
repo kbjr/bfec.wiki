@@ -1,3 +1,8 @@
+
+This document describes the grammar for the bfec schema language.
+
+## EBNF
+
 ```ebnf
 (* Character Classes *)
 
@@ -289,3 +294,123 @@ decl_from = "from" , ignored , str_literal
 
 from_member = from_name , [ ignored , "as" , [ ignored ] , from_name ] ;
 ```
+
+
+
+## Comments
+
+The bfec language supports only line comments, beginning with a `#` character
+
+```bfec
+# Comment
+```
+
+
+
+## Literals / Constants
+
+_TODO: Literals / constants types section_
+
+
+
+## Built-in Types
+
+_TODO: Built-in types section_
+
+
+
+## Identifiers
+
+_TODO: Identifiers section_
+
+
+
+## Structs
+
+A `struct` in the bfec language allows defining a byte-aligned data structure. Fields within a `struct` are ordered, meaning the fields will appear in the encoded binary format in the same order that they are found in the `struct` declaration. The following basic `struct`:
+
+```bfec
+struct Foo {
+  bar: u32;
+  baz: u16;
+  qux: u16;
+}
+```
+
+would be laid out in encoded form like this:
+
+```
+/------ 1 ------|------ 2 ------|------ 3 ------|------ 4 ------\
+ 0 1 2 3 4 5 6 7 8 9 a b c d e f 0 1 2 3 4 5 6 7 8 9 a b c d e f
++---------------------------------------------------------------+
+|                                                               |
+|                              bar                              |
+|                                                               |
++-------------------------------+-------------------------------+
+|                               |                               |
+|              baz              |              qux              |
+|                               |                               |
++-------------------------------+-------------------------------+
+```
+
+### The Root `$` Struct
+
+Every schema defined in the bfec language should define a special `struct` called `$`. This struct represents the top-level "root" structure of the schema.
+
+```bfec
+schema $ {
+  foo: Foo;
+}
+```
+
+### Binary Structs
+
+A "binary struct" (`bin`) functions exactly the same way as a regular `struct`, with the exception that the fields inside of it do not have to be byte aligned. For example:
+
+```bfec
+bin Foo {
+  bar: b4;
+  baz: b2;
+  qux: b2;
+}
+```
+
+would be laid out in encoded form like this:
+
+```
+/------ 1 ------\
+ 0 1 2 3 4 5 6 7 
++-------+---+---+
+|       | b | q |
+|  bar  | a | u |
+|       | z | x |
++-------+---+---+
+```
+
+### Inline Refinements
+
+_TODO: Inline refinements section_
+
+### Conditional Fields
+
+_TODO: Conditional fields section_
+
+
+
+## Switches
+
+_TODO: Switches section_
+
+
+
+## Enums
+
+_TODO: Enums section_
+
+
+
+## Imports
+
+_TODO: Imports section_
+
+
