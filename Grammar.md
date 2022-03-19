@@ -311,6 +311,52 @@ The bfec language supports only line comments, beginning with a `#` character
 
 _TODO: Literals / constants types section_
 
+### Integer Literals
+
+_TODO: Integer Literals section_
+
+### Byte String Literals
+
+_TODO: Byte String Literals section_
+
+### Unicode String Literals
+
+_TODO: Unicode String Literals section_
+
+### Fixed Integer Types
+
+_TODO: Fixed Integer Types section_
+
+### Variable-Width Integers
+
+_TODO: Variable-Width Integers section_
+
+### Length Fields
+
+_TODO: Length Fields section_
+
+### Float and Decimal Types
+
+_TODO: Float and Decimal Types section_
+
+### Bit Field Types
+
+_TODO: Bit Field Types section_
+
+### Text Types
+
+_TODO: Text Types section_
+
+### Checksum Fields
+
+_TODO: Checksum Fields section_
+
+
+
+## Arrays
+
+_TODO: Arrays section_
+
 
 
 ## Built-in Types
@@ -395,11 +441,23 @@ _TODO: Inline refinements section_
 
 _TODO: Conditional fields section_
 
+### Parameters
+
+_TODO: Parameters section_
+
+### Expansions
+
+_TODO: Expansions section_
+
 
 
 ## Switches
 
 _TODO: Switches section_
+
+### Invalid and Void Branches
+
+_TODO: Invalid and void branches section_
 
 
 
