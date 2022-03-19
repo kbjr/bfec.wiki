@@ -315,13 +315,27 @@ The bfec language supports only line comments, beginning with a `#` character
 
 > _TODO: Integer Literals section_
 
+```bfec
+1234
+0x89ab
+123_456_789
+```
+
 ### Byte String Literals
 
 > _TODO: Byte String Literals section_
 
+```bfec
+"foo bar baz \n \r \t \b \0 \xff"
+```
+
 ### Unicode String Literals
 
 > _TODO: Unicode String Literals section_
+
+```bfec
+'foo bar baz \n \r \t \b \0 \xff \u{1234}'
+```
 
 
 
@@ -333,29 +347,141 @@ The bfec language supports only line comments, beginning with a `#` character
 
 > _TODO: Fixed Integer Types section_
 
+#### Unsigned
+
+```bfec
+u8
+u16
+u24
+u32
+u64
+u128
+```
+
+##### Big-Endian
+
+```bfec
+u8_be
+u16_be
+u24_be
+u32_be
+u64_be
+u128_be
+```
+
+##### Little-Endian
+
+```bfec
+u8_le
+u16_le
+u24_le
+u32_le
+u64_le
+u128_le
+```
+
+#### Signed
+
+```bfec
+i8
+i16
+i24
+i32
+i64
+i128
+```
+
+##### Big-Endian
+
+```bfec
+i8_be
+i16_be
+i24_be
+i32_be
+i64_be
+i128_be
+```
+
+##### Little-Endian
+
+```bfec
+i8_le
+i16_le
+i24_le
+i32_le
+i64_le
+i128_le
+```
+
 ### Variable-Width Integers
 
 > _TODO: Variable-Width Integers section_
+
+```bfec
+varint<u32>
+```
 
 ### Length Fields
 
 > _TODO: Length Fields section_
 
+```bfec
+len<u32>
+```
+
 ### Float and Decimal Types
 
 > _TODO: Float and Decimal Types section_
+
+#### Binary Floats
+
+```bfec
+f16
+f32
+f64
+```
+
+#### Decimal Floats
+
+```bfec
+d16
+d32
+d64
+```
 
 ### Bit Field Types
 
 > _TODO: Bit Field Types section_
 
+```bfec
+b1
+b2
+b3
+# ...
+b30
+b31
+b32
+```
+
 ### Text Types
 
 > _TODO: Text Types section_
 
+```bfec
+ascii<4>
+ascii<null>
+utf8<u32>
+utf16<varint<u32>>
+utf32<...>
+```
+
 ### Checksum Fields
 
 > _TODO: Checksum Fields section_
+
+```bfec
+checksum<u32>(@.data, 'crc32')
+```
 
 
 
@@ -363,15 +489,30 @@ The bfec language supports only line comments, beginning with a `#` character
 
 > _TODO: Arrays section_
 
+```bfec
+u32[u32]
+```
+
 ### "Take Rest" Expansions
 
 > _TODO: Take rest expansions section_
+
+```bfec
+u32[...]
+```
 
 
 
 ## Identifiers and Name Paths
 
 > _TODO: Identifiers and name paths section_
+
+```bfec
+Foo
+Foo.bar
+$.foo.bar
+@.foo.bar
+```
 
 
 
