@@ -334,7 +334,7 @@ The bfec language supports only line comments, beginning with a `#` character
 > _TODO: Unicode String Literals section_
 
 ```bfec
-'foo bar baz \n \r \t \b \0 \xff \u{1234}'
+'foo bar baz 💩 \n \r \t \b \0 \xff \u{1234}'
 ```
 
 
