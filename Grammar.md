@@ -369,9 +369,9 @@ The bfec language supports only line comments, beginning with a `#` character
 
 
 
-## Identifiers
+## Identifiers and Name Paths
 
-> _TODO: Identifiers section_
+> _TODO: Identifiers and name paths section_
 
 
 
@@ -441,17 +441,45 @@ would be laid out in encoded form like this:
 
 > _TODO: Inline refinements section_
 
+```bfec
+struct Foo {
+  bar: u8 -> bin {
+    baz: b1;
+    qux: b1;
+  };
+}
+```
+
 ### Conditional Fields
 
 > _TODO: Conditional fields section_
+
+```bfec
+struct Foo {
+  bar: u8;
+  baz?(@.baz == 0): u8;
+}
+```
 
 ### Parameters
 
 > _TODO: Parameters section_
 
+```bfec
+struct Foo {
+  bar: Bar($.baz);
+}
+```
+
 ### Expansions
 
 > _TODO: Expansions section_
+
+```bfec
+struct Foo {
+  ...Bar;
+}
+```
 
 
 
