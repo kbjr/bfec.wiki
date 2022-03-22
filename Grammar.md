@@ -29,7 +29,11 @@ non_newline = any_char - newline ;
 
 (* Comments *)
 
-line_comment  = "#" , [{ non_newline }] ;
+line_comment = "#" , [{ non_newline }] ;
+
+block_comment = "#--" , block_comment_markdown_contents , "#--" ;
+
+block_comment_markdown_contents = ? Any content other than the ending "#--" interpretted as markdown ? ;
 
 
 
@@ -102,7 +106,7 @@ type_builtin_static_byte_array = "u8" , [ ignored ] , "[" , [ ignored ] , int_li
 
 type_builtin_checksum = "checksum"
                       , [ ignored ] , "<"
-                        , [ ignored ] , ( type_builtin_uint | type_builtin_sint | type_builtin_byte_array )
+                        , [ ignored ] , ( type_builtin_uint | type_builtin_sint | type_builtin_text | type_builtin_byte_array )
                       , [ ignored ] , ">"
                       , [ ignored ] , "("
                         , [ ignored ] , name_path
@@ -293,17 +297,30 @@ decl_from = "from" , ignored , str_literal
           ;
 
 from_member = from_name , [ ignored , "as" , [ ignored ] , from_name ] ;
+
 ```
 
 
 
 ## Comments
 
-The bfec language supports only line comments, beginning with a `#` character
+The bfec language supports two types of comments: Line comments, beginning with a `#` character
 
 ```bfec
 # Comment
 ```
+
+And block comments, surrounded on both sides by `#--` fences
+
+```bfec
+#--
+Comment
+More Comment
+[And Links](https://example.com) and **other markdown** _stuff_.
+#--
+```
+
+Block comment body contents are formatted as Markdown, for the purpose of standardizing on a well-known format more sophisticated than plain text that can be used for auto-generating documentation from schemas.
 
 
 
