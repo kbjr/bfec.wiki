@@ -320,7 +320,7 @@ More Comment
 #--
 ```
 
-Block comment body contents are formatted as Markdown, for the purpose of standardizing on a well-known format more sophisticated than plain text that can be used for auto-generating documentation from schemas.
+Block comment body contents are formatted as [Markdown](https://www.markdownguide.org/), for the purpose of standardizing on a well-known format more sophisticated than plain text that can be used for auto-generating documentation from schemas.
 
 
 
