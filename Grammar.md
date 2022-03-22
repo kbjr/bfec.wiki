@@ -568,7 +568,7 @@ would be laid out in encoded form like this:
 Every schema defined in the bfec language should define a special `struct` called `$`. This struct represents the top-level "root" structure of the schema.
 
 ```bfec
-schema $ {
+struct $ {
   foo: Foo;
 }
 ```
